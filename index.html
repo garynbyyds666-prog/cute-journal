@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小确幸手帐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <h1 class="brand">小确幸手帐</h1>
+      <div class="cal">
+        <div class="cal-head">
+          <button id="prev" aria-label="上个月">‹</button>
+          <span id="monthLabel"></span>
+          <button id="next" aria-label="下个月">›</button>
+        </div>
+        <div class="cal-week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+        <div class="cal-grid" id="grid"></div>
+      </div>
+      <button class="pill" id="todayBtn">回到今天</button>
+      <p class="stat" id="stat"></p>
+    </aside>
+
+    <main class="page">
+      <span class="tape t1"></span>
+      <span class="tape t2"></span>
+      <header class="top">
+        <div>
+          <div class="date" id="dateLabel"></div>
+          <div class="week" id="weekLabel"></div>
+        </div>
+        <div class="pickers">
+          <div class="picker" id="moods" aria-label="今天的心情"></div>
+          <div class="picker" id="weathers" aria-label="今天的天气"></div>
+        </div>
+      </header>
+      <input id="title" class="title" maxlength="30" placeholder="给今天起个小标题">
+      <div class="paper" id="paper">
+        <textarea id="text" placeholder="今天有什么想记下来的？一件小事也可以。"></textarea>
+        <div class="layer" id="layer"></div>
+      </div>
+      <footer class="bottom">
+        <div class="tray" id="tray"></div>
+        <div class="hint">点贴纸加到纸上 · 拖动移位 · 滚轮缩放 · 双击删除</div>
+        <span class="saved" id="saved">已保存</span>
+        <button class="pill ghost" id="clearBtn">清空这一天</button>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

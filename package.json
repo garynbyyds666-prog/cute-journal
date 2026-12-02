@@ -1,0 +1,35 @@
+{
+  "name": "cute-journal",
+  "version": "0.1.0",
+  "description": "可爱风手帐应用",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.example.cutejournal",
+    "productName": "小确幸手帐",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "style.css",
+      "app.js"
+    ],
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "artifactName": "CuteJournal-Setup-${version}.exe"
+    }
+  },
+  "author": "cute-journal"
+}
